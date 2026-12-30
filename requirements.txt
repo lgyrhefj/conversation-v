@@ -1,0 +1,6 @@
+﻿faster-whisper
+ollama
+edge-tts
+av
+numpy
+gradio
